@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/xmidt-event-streams instead.
 module github.com/xmidt-org/xmidt-event-streams
 
 go 1.25.0
@@ -14,7 +15,7 @@ require (
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/lestrrat-go/jwx/v2 v2.1.1
 	github.com/prometheus/client_golang v1.20.5
-	github.com/prometheus/client_model v0.6.2
+	github.com/prometheus/client_model v0.6.2 // indirect
 	github.com/satori/go.uuid v1.2.0
 	github.com/stretchr/testify v1.11.1
 	github.com/xmidt-org/arrange v0.5.1

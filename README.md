@@ -1,7 +1,10 @@
 # xmidt-event-streams
 
-[![CI](https://github.com/xmidt-org/xmidt-event-streams/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/xmidt-event-streams/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/xmidt-org/xmidt-event-streams/branch/main/graph/badge.svg)](https://codecov.io/gh/xmidt-org/xmidt-event-streams)
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/xmidt-event-streams](https://github.com/rdkcentral/xmidt-event-streams).
+> Please open issues and pull requests there.
+
 [![Go Reference](https://pkg.go.dev/badge/github.com/xmidt-org/xmidt-event-streams.svg)](https://pkg.go.dev/github.com/xmidt-org/xmidt-event-streams)
 [![Apache 2.0 License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/xmidt-org/xmidt-event-streams/blob/main/LICENSE)
 [![Latest Release](https://img.shields.io/github/v/release/xmidt-org/xmidt-event-streams)](https://github.com/xmidt-org/xmidt-event-streams/releases)
